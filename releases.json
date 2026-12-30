@@ -4,9 +4,145 @@
       "latest": "0.9",
       "ranges": {
         "0.9": {
-          "latest": "0.9.154",
+          "latest": "0.9.155",
           "is_prerelease": false,
           "versions": {
+            "0.9.155": {
+              "release_url": "https://github.com/nextest-rs/nextest/releases/cargo-nextest-0.9.155",
+              "status": "active",
+              "locations": [
+                {
+                  "target": "x86_64-unknown-linux-gnu",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-gnu.tar.gz",
+                  "checksums": {
+                    "blake2b": "3c9eb31260de48221d671384538142468fb99b4540e236c272626575c555e9aa834fdc644e3042a04f6be546ad93d8e17933efb3a76a30ca8a3724974bf5d01e",
+                    "sha256": "57a03a92e0777006803c182d1008645f63970ee1a6ccba205f06ae9971d3ded3"
+                  },
+                  "min_glibc": "2.27"
+                },
+                {
+                  "target": "x86_64-unknown-linux-musl",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-musl.tar.gz",
+                  "checksums": {
+                    "blake2b": "2da36d2f7509b340ad548050e7e34cb03d4858dad5c23b95945dd921c055e4384da2b32841174eef5fcb893fb3b9ebb6ce68bd5581073659ebd9632549f52d28",
+                    "sha256": "1fa5aff4abf87311a070010485aed1d71758181e6d520b9077558b0b2474ea64"
+                  }
+                },
+                {
+                  "target": "aarch64-unknown-linux-gnu",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-unknown-linux-gnu.tar.gz",
+                  "checksums": {
+                    "blake2b": "1fadbe46fb36b00ca1ccaffc07f721c4f5854048921cbe78f426488ebd9c10ea3e4e1fb0c0ae90df45e7a6fa4e09baf4c0c4a8202d65234900e954f588749275",
+                    "sha256": "5465383920850ab756b0f60e7fabac597413be404d0dc06eb1019553d8f579e5"
+                  },
+                  "min_glibc": "2.27"
+                },
+                {
+                  "target": "aarch64-unknown-linux-musl",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-unknown-linux-musl.tar.gz",
+                  "checksums": {
+                    "blake2b": "34e999b39a96667d6e62544dbc5b420568b693e55327bf174b29c6695710837dc7fcea18aeff8fb2a436c87a5d630c45822c255dc1fa1ccf7164f10545a3fa07",
+                    "sha256": "b85cfb34a2c4cd6abfff0fdc7d0fab7e27cbaeddf689e8271cf2578243c6d4a8"
+                  }
+                },
+                {
+                  "target": "riscv64gc-unknown-linux-gnu",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-riscv64gc-unknown-linux-gnu.tar.gz",
+                  "checksums": {
+                    "blake2b": "50e79ef9eac0d9cc73dc32c99745d6cbcad02b7d15c9a6468e03f239ea9ec5d33c0131d48884bd54189fa0a5b1e9a325effa065137745646be988e478f4c612c",
+                    "sha256": "41fb4b5bdf914e82ae87b4f3abab6fb4850b70886717e059f3fb12fd11136881"
+                  },
+                  "min_glibc": "2.27"
+                },
+                {
+                  "target": "x86_64-pc-windows-msvc",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.tar.gz",
+                  "checksums": {
+                    "blake2b": "8295955a236cbda9725c0a66e0a5c8944c573455c263f515f3adf32c90652c74741e3f73855b33732f110052653f86f207437cbdb2197af9910b00627e6c1fdb",
+                    "sha256": "b587e0589dc53fab9054eda963897cebc7f8a185732213a61c6e3cc0bd694328"
+                  }
+                },
+                {
+                  "target": "x86_64-pc-windows-msvc",
+                  "format": "zip",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.zip",
+                  "checksums": {
+                    "blake2b": "533945647b2694c38a3883399eb1e82318a85b86bf0dabc855659694afc4601a56b1446b983844b79eef2b706be82691d614a32a65b05d5df3ced3f195631211",
+                    "sha256": "ac1108241aad54000b9fd7b9617cbfc04e4c124b38dd67f56c911c4c4d672cdd"
+                  }
+                },
+                {
+                  "target": "i686-pc-windows-msvc",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-i686-pc-windows-msvc.tar.gz",
+                  "checksums": {
+                    "blake2b": "e44a6ec87cf33b644f5a7e79d7119cc57d2c235ad9edc990c1e5c660e4003128009c577e5ab1e146ddae27642fdf7284f0642828b3c73c0996454d886feec66e",
+                    "sha256": "0714e3e0cd3156e9b2cd9bb0d2537fa237a9f8251c9501fd987b12309d06657f"
+                  }
+                },
+                {
+                  "target": "i686-pc-windows-msvc",
+                  "format": "zip",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-i686-pc-windows-msvc.zip",
+                  "checksums": {
+                    "blake2b": "4481999355fd1491a60466438b6e6ada498f37a1aff52d6dc4570133018a2169a207bf6d98e395cc2cb71c5219b51cca7b67f64e7d3a25fa136878534d498b02",
+                    "sha256": "89cf6b7c643cbd2eb7134a10c5654562e8183b0cfe75970122ed90be1020ecbc"
+                  }
+                },
+                {
+                  "target": "aarch64-pc-windows-msvc",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-pc-windows-msvc.tar.gz",
+                  "checksums": {
+                    "blake2b": "96a89e4faec3e99217a7884d5490499d19efbe46aacbf26061d4ed9326242543e5436aca4199ecca46cf164e174438e47027af0ef200665e024b9e55a3507da9",
+                    "sha256": "4c8240477b2243f3bc517fc85669decee863cb1b6451d89a4def130d419b4ab9"
+                  }
+                },
+                {
+                  "target": "aarch64-pc-windows-msvc",
+                  "format": "zip",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-pc-windows-msvc.zip",
+                  "checksums": {
+                    "blake2b": "a5c3127ddfdbd24a1dd8a60aa81d161adb24236e52d0d5add16aac6853502e5ee06e1c47a9ea88adebe25d76edc788828df42558f2aa1cb297551bde3681cec3",
+                    "sha256": "d91a9a84e5830013b4f02e4bb8c229b97ebecf78beadf21d09ebebac2f532b07"
+                  }
+                },
+                {
+                  "target": "universal-apple-darwin",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-universal-apple-darwin.tar.gz",
+                  "checksums": {
+                    "blake2b": "c5f570dd12b1776e1b1502c72b302ed66187f91ce45b0cee26ed4666e18b04b5fa9ec01c14c9fdcb89bb2e3d31413bbd930fd44b27898e2d5cd2b07f8731cbde",
+                    "sha256": "af610191a52cf5a939385b49f5bdb2eea2800235a19ec71ea2a0e4e34fe0fec2"
+                  }
+                },
+                {
+                  "target": "x86_64-unknown-freebsd",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-freebsd.tar.gz",
+                  "checksums": {
+                    "blake2b": "d4fb90800fa7b597262befb31734ab374e9a2d7865049470baabe66bf1292f7d0f7a7e2215e3a55c2e497e57286f3c8b69d54030a49663edafbb45c17145f518",
+                    "sha256": "022791466261a67e589dae1317d60d86e92c7e7f91a06d4cc0551e52fac22ac2"
+                  }
+                },
+                {
+                  "target": "x86_64-unknown-illumos",
+                  "format": "tar.gz",
+                  "url": "https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-illumos.tar.gz",
+                  "checksums": {
+                    "blake2b": "e63816a76eb4ee192d6df3b98d647256c960a0b212b851891d0059318287968658d812abf77bc54138ab103027d335da48a2d38f7d0615927700bacf5174d50a",
+                    "sha256": "4374d05066bf652d48f16214bbfa9853c0e3fdd8c905ac6b84c33ca1952e27b9"
+                  }
+                }
+              ],
+              "metadata": null
+            },
             "0.9.154": {
               "release_url": "https://github.com/nextest-rs/nextest/releases/cargo-nextest-0.9.154",
               "status": "active",
