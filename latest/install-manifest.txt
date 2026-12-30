@@ -1,18 +1,18 @@
 mukti-install-manifest 1
 project cargo-nextest
-version 0.9.154
+version 0.9.155
 status active
-archive x86_64-unknown-linux-gnu tar.gz 4168dffaa1d41dd9490c7027e4f59fe654d0a139cebcc96bf418d42c7c4b0e31 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-linux-gnu.tar.gz min-glibc=2.27
-archive x86_64-unknown-linux-musl tar.gz 20e8811cceb5e48aadaec635b5f8429933d358ab701891f2eebb31a8e1c080a1 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-linux-musl.tar.gz
-archive aarch64-unknown-linux-gnu tar.gz 991bd6d0abb41769429936b95e3ae3f925e61a6098cc205d73aca3b1bffabe80 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-unknown-linux-gnu.tar.gz min-glibc=2.27
-archive aarch64-unknown-linux-musl tar.gz 175cfa276c1a5f13e26ea45ff75fed7e97e22b38d06bcd1dd0645d9c420c6358 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-unknown-linux-musl.tar.gz
-archive riscv64gc-unknown-linux-gnu tar.gz 93b392ffa1b372b3aca0e89390274633c8ec80a8d5b96cb7e650b1a0165b8714 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-riscv64gc-unknown-linux-gnu.tar.gz min-glibc=2.27
-archive x86_64-pc-windows-msvc tar.gz f87b8ed439cdcee1a9d623a9535babf964ab02854904c8a25380d8bded267b40 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-pc-windows-msvc.tar.gz
-archive x86_64-pc-windows-msvc zip 5e12f72b603894c6e0a2b2b8c4421e1a3009633ff6ef49be8c85be61f43a9e83 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-pc-windows-msvc.zip
-archive i686-pc-windows-msvc tar.gz a6b567e98c5c357d6ccc2c205d0c334234bf12108dc34a20920c3e8ec9580d37 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-i686-pc-windows-msvc.tar.gz
-archive i686-pc-windows-msvc zip 614660aef75db19f6b7ff3d1d14599b4093c48bb26c8015e4a7d06f6eeaf915d https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-i686-pc-windows-msvc.zip
-archive aarch64-pc-windows-msvc tar.gz 2a41a34bc81c5ae66d6f47c37a6444eb19bc6534f557574fea9f60370ef1db46 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-pc-windows-msvc.tar.gz
-archive aarch64-pc-windows-msvc zip bc74b7b67ff0abdb955c5797e104c757975ce4bcaf9c8d4a5f440af5ca0ca8b5 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-aarch64-pc-windows-msvc.zip
-archive universal-apple-darwin tar.gz 0418664e66de28e13d9e2cf8c3e0db947b2f59c6d5133c593538aef4e23f4ca8 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-universal-apple-darwin.tar.gz
-archive x86_64-unknown-freebsd tar.gz 2b0cf21762a46cb0998482ecb08b1c72248f67354777d9ff1ea8394027c693ed https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-freebsd.tar.gz
-archive x86_64-unknown-illumos tar.gz cd2d83e6de68040b68cb43209ba1946cafa8dc99e0718edbb1e94ee72da85791 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.154/cargo-nextest-0.9.154-x86_64-unknown-illumos.tar.gz
+archive x86_64-unknown-linux-gnu tar.gz 57a03a92e0777006803c182d1008645f63970ee1a6ccba205f06ae9971d3ded3 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-gnu.tar.gz min-glibc=2.27
+archive x86_64-unknown-linux-musl tar.gz 1fa5aff4abf87311a070010485aed1d71758181e6d520b9077558b0b2474ea64 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-linux-musl.tar.gz
+archive aarch64-unknown-linux-gnu tar.gz 5465383920850ab756b0f60e7fabac597413be404d0dc06eb1019553d8f579e5 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-unknown-linux-gnu.tar.gz min-glibc=2.27
+archive aarch64-unknown-linux-musl tar.gz b85cfb34a2c4cd6abfff0fdc7d0fab7e27cbaeddf689e8271cf2578243c6d4a8 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-unknown-linux-musl.tar.gz
+archive riscv64gc-unknown-linux-gnu tar.gz 41fb4b5bdf914e82ae87b4f3abab6fb4850b70886717e059f3fb12fd11136881 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-riscv64gc-unknown-linux-gnu.tar.gz min-glibc=2.27
+archive x86_64-pc-windows-msvc tar.gz b587e0589dc53fab9054eda963897cebc7f8a185732213a61c6e3cc0bd694328 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.tar.gz
+archive x86_64-pc-windows-msvc zip ac1108241aad54000b9fd7b9617cbfc04e4c124b38dd67f56c911c4c4d672cdd https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-pc-windows-msvc.zip
+archive i686-pc-windows-msvc tar.gz 0714e3e0cd3156e9b2cd9bb0d2537fa237a9f8251c9501fd987b12309d06657f https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-i686-pc-windows-msvc.tar.gz
+archive i686-pc-windows-msvc zip 89cf6b7c643cbd2eb7134a10c5654562e8183b0cfe75970122ed90be1020ecbc https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-i686-pc-windows-msvc.zip
+archive aarch64-pc-windows-msvc tar.gz 4c8240477b2243f3bc517fc85669decee863cb1b6451d89a4def130d419b4ab9 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-pc-windows-msvc.tar.gz
+archive aarch64-pc-windows-msvc zip d91a9a84e5830013b4f02e4bb8c229b97ebecf78beadf21d09ebebac2f532b07 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-aarch64-pc-windows-msvc.zip
+archive universal-apple-darwin tar.gz af610191a52cf5a939385b49f5bdb2eea2800235a19ec71ea2a0e4e34fe0fec2 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-universal-apple-darwin.tar.gz
+archive x86_64-unknown-freebsd tar.gz 022791466261a67e589dae1317d60d86e92c7e7f91a06d4cc0551e52fac22ac2 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-freebsd.tar.gz
+archive x86_64-unknown-illumos tar.gz 4374d05066bf652d48f16214bbfa9853c0e3fdd8c905ac6b84c33ca1952e27b9 https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-0.9.155/cargo-nextest-0.9.155-x86_64-unknown-illumos.tar.gz
